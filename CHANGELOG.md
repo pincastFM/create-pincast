@@ -2,6 +2,18 @@
 
 Each release of `create-pincast`, newest first. The README's Versions section explains what a patch, a minor and a major mean for this package. There are no dates here because npm keeps them.
 
+## 0.3.0
+
+### Added
+
+- Every new app gets two more files: `AGENTS.md`, which tells a coding agent how the Placecard API works and what to send, and `CLAUDE.md`, whose one line has Claude Code read `AGENTS.md`.
+- The starter's test mock answers each refused call with the code, field and fix the API reference gives for it.
+
+### Changed
+
+- Installs `@pincast/cli` 0.3.0, pinned to that exact version, and that package pins `@pincast/api` 0.2.0 the same way.
+- The starter app is copied from commit `e41466f` of the example app, still on `@pincast/placecard-kit` 1.6.1.
+
 ## 0.2.0
 
 The command now runs from `@pincast/cli`, the package behind the `pincast` command, so `npm create pincast` and `pincast init` run the same code.

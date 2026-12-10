@@ -1,6 +1,6 @@
 {
   "name": "create-pincast",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "One command to a working Placecard app with its own test key.",
   "license": "MIT",
   "repository": {
@@ -27,7 +27,7 @@
     "node": ">=20.12"
   },
   "dependencies": {
-    "@pincast/cli": "0.1.0"
+    "@pincast/cli": "0.3.0"
   },
   "scripts": {
     "test": "node --test test/*.test.js",
