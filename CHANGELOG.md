@@ -2,6 +2,14 @@
 
 Each release of `create-pincast`, newest first. The README's Versions section explains what a patch, a minor and a major mean for this package. There are no dates here because npm keeps them.
 
+## 0.3.1
+
+### Changed
+
+- Installs `@pincast/cli` 0.3.1, pinned to that exact version. That package still pins `@pincast/api` 0.2.0.
+- The `AGENTS.md` in every new app names the five webhook events, says browser keys only read public sets, and tells a coding agent never to open `.env`.
+- The starter app is copied from commit `9dcc205` of the example app, still on `@pincast/placecard-kit` 1.6.1.
+
 ## 0.3.0
 
 ### Added
