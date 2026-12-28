@@ -2,6 +2,19 @@
 
 Each release of `create-pincast`, newest first. The README's Versions section explains what a patch, a minor and a major mean for this package. There are no dates here because npm keeps them.
 
+## 0.4.0
+
+### Added
+
+- The starter app collects a card. A form takes the code on a lantern's plaque, and the app's server checks it, then records the card for that browser's own guest. A check-in sent again after a lost or cut-off answer counts once.
+- `npm run goldens` in a new app writes the starter's goldens again, and a failing golden names that command.
+
+### Changed
+
+- Installs `@pincast/cli` 0.4.0, pinned to that exact version, and that package pins `@pincast/api` 0.3.0 the same way.
+- The starter's README no longer says to clone the app, and its `AGENTS.md` counts the API's eleven calls.
+- The starter app is copied from commit `9ef6ab3` of the example app, still on `@pincast/placecard-kit` 1.6.1.
+
 ## 0.3.1
 
 ### Changed
