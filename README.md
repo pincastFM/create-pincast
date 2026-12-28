@@ -49,10 +49,10 @@ To move the starter to a newer commit of the example app, sync it in `@pincast/c
 ## Versions
 
 - **Patch** (0.2.0 to 0.2.1): a fix, or a change a script can't see, such as clearer text.
-- **Minor** (0.2.1 to 0.3.0): something new, and everything that worked still works.
-- **Major** (0.3.0 to 1.0.0): something that worked can stop working, such as an exit code that changes meaning or a higher lowest Node version.
+- **Minor** (0.2.1 to 0.3.0): something new.
+- **Major** (1.0.0 to 2.0.0): a change that would break your script, such as an exit code that changes meaning or a higher lowest Node version.
 
-A release that moves the `@pincast/cli` pin takes the larger of the two changes. While the version starts with 0, a range like `^0.2.0` takes patches only.
+While the version starts with 0, a change that would break your script raises the minor, from 0.2 to 0.3, and that version's changelog entry says first what to change. A release that moves the `@pincast/cli` pin takes the larger of the two changes.
 
 ## License
 

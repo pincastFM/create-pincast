@@ -13,7 +13,7 @@ Each release of `create-pincast`, newest first. The README's Versions section ex
 
 - Installs `@pincast/cli` 0.4.0, pinned to that exact version, and that package pins `@pincast/api` 0.3.0 the same way.
 - The starter's README no longer says to clone the app, and its `AGENTS.md` counts the API's eleven calls.
-- The starter app is copied from commit `9ef6ab3` of the example app, still on `@pincast/placecard-kit` 1.6.1.
+- The starter app is copied from commit `db2fae8` of the example app, still on `@pincast/placecard-kit` 1.6.1.
 
 ## 0.3.1
 
