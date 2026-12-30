@@ -2,6 +2,14 @@
 
 Each release of `create-pincast`, newest first. The README's Versions section explains what a patch, a minor and a major mean for this package. There are no dates here because npm keeps them.
 
+## 0.5.0
+
+### Changed
+
+- Installs `@pincast/cli` 0.5.0, pinned to that exact version, and that package pins `@pincast/api` 0.4.0 the same way.
+- The `AGENTS.md` in a new app names `claims_busy`, the 503 a claim answers when something else held the same rows for 5 seconds. It tells a coding agent to wait the seconds in `Retry-After`, then send the same claim once.
+- The starter app is copied from commit `a5c511e` of the example app, still on `@pincast/placecard-kit` 1.6.1. Only its `AGENTS.md` changed.
+
 ## 0.4.0
 
 ### Added
